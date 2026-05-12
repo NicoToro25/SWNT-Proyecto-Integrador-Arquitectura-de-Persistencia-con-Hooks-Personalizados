@@ -1,4 +1,4 @@
-# SWNT-Proyecto-Integrador-Arquitectura-de-Persistencia-con-Hooks-Personalizados
+# SWNT Proyecto Integrador Arquitectura de Persistencia con Hooks Personalizados
 
 ## Nicolás Toro Criollo
 
