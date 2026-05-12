@@ -5,9 +5,18 @@
 ---
 
 
-## Entregables
+## Entregables ❗
 
-### Memoria Técnica: Arquitectura TaskMaster AI
+### 1. Código del Custom Hook
+
+[useTask](src/hooks/tasks/useTasks.ts)
+
+
+### 2. Ejemplo de implementación en componente
+
+[TaskBoardDemo](src/components/tasks/TaskBoardDemo.tsx)
+
+### 3. Memoria Técnica: Arquitectura TaskMaster AI
 
 #### Decisiones Arquitectónicas Fundamentales
 
